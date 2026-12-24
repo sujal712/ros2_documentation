@@ -326,7 +326,7 @@ service calls:
           {
               client_cb_group_ = nullptr;
               timer_cb_group_ = nullptr;
-              client_ptr_ = this->create_client<std_srvs::srv::Empty>("test_service", rmw_qos_profile_services_default,
+              client_ptr_ = this->create_client<std_srvs::srv::Empty>("test_service", rclcpp::ServicesQoS(),
                                                                       client_cb_group_);
 
               auto timer_callback = [this](){
