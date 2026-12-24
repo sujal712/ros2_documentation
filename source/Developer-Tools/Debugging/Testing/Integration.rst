@@ -318,7 +318,7 @@ After following the above steps, your package (here named 'app') ought to look a
   app/
     CMakeLists.txt
     package.xml
-    tests/
+    test/
         test_integration.py
 
 Integration tests can be part of any ROS package.
