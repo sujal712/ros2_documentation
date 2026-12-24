@@ -159,9 +159,10 @@ The ``rmw`` repository
 The ROS middleware interface (``rmw`` |API|) is the minimal set of primitive middleware capabilities needed to build ROS on top.
 Providers of different middleware implementations must implement this interface in order to support the entire ROS stack on top.
 Currently most of the middleware implementations are for different DDS vendors.
+There are also non-DDS implementations, such as ``rmw_zenoh_cpp`` for :ref:`Zenoh <about-middleware-impls_struct_zenoh>`.
 
 The ``rmw`` |API| is located in the `ros2/rmw <https://github.com/ros2/rmw>`_ repository.
-The ``rmw`` |package| contains the C headers which define the interface, the implementation of which is provided by the various |packages| of rmw implementations for different DDS vendors.
+The ``rmw`` |package| contains the C headers which define the interface, the implementation of which is provided by the various |packages| of rmw implementations for different middleware vendors.
 
 For a definition of the ``rmw`` |API|, see `the rmw docs <http://docs.ros.org/en/{DISTRO}/p/rmw/>`_.
 

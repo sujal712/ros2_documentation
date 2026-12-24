@@ -45,7 +45,9 @@ See :doc:`Install RMW implementations <../RMW-Implementations>`.
 
 Both C++ and Python nodes support an environment variable ``RMW_IMPLEMENTATION`` that allows the user to select the RMW implementation to use when running ROS 2 applications.
 
-The user may set this variable to a specific implementation identifier, such as ``rmw_cyclonedds_cpp``, ``rmw_fastrtps_cpp``, ``rmw_connextdds``, or ``rmw_gurumdds_cpp``.
+The user may set this variable to a specific implementation identifier, such as ``rmw_cyclonedds_cpp``, ``rmw_fastrtps_cpp``, ``rmw_connextdds``, ``rmw_gurumdds_cpp``, or ``rmw_zenoh_cpp``.
+By default, nodes using ``rmw_zenoh_cpp`` need a running Zenoh router to discover each other.
+See :ref:`how to start the router and run the demo nodes <working-with-zenoh_run-talker-listener>`.
 
 For example, to run the talker demo using the C++ talker and Python listener with the Connext RMW implementation:
 
