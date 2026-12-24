@@ -54,7 +54,7 @@ Build from source code
 Building from source is only recommended if latest features are needed.
 
 By default, we vendor and compile ``zenoh-cpp`` with a subset of zenoh features.
-The ``ZENOHC_CARGO_FLAGS`` CMake argument may be overwritten with other features included if required.
+Additional ``zenoh-c`` features can be enabled with the ``ZENOHC_EXTRA_FEATURES`` CMake argument, as a space-separated list, e.g. ``--cmake-args -DZENOHC_EXTRA_FEATURES=stats``.
 See `zenoh_cpp_vendor/CMakeLists.txt <https://github.com/ros2/rmw_zenoh/blob/{DISTRO}/zenoh_cpp_vendor/CMakeLists.txt>`__ for more details.
 
 1. Clone the repository
