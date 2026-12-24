@@ -5,6 +5,7 @@ launch:
       pkg: rclcpp_components
       exec: component_container
       name: image_container
+      namespace: ''
       composable_node:
         - pkg: image_tools
           plugin: image_tools::Cam2Image
@@ -23,7 +24,7 @@ launch:
               value: keep_last
           extra_arg:
             - name: use_intra_process_comms
-              value: true
+              value: 'true'
 
         - pkg: image_tools
           plugin: image_tools::ShowImage
@@ -36,4 +37,4 @@ launch:
               value: keep_last
           extra_arg:
             - name: use_intra_process_comms
-              value: true
+              value: 'true'
